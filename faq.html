@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flood Insurance FAQ | Kevin Huggett Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Playfair+Display:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="index.html" class="nav-brand"><div class="nav-icon">🌊</div><div class="nav-brand-text">Flood Insurance Quotes</div></a><div class="nav-links"><a href="index.html">Home</a><a href="why-flood.html">Why Flood</a><a href="coverage.html">Coverage Options</a><a href="faq.html" class="active">FAQ</a><a href="contact.html">Contact</a></div><div class="nav-right"><a href="tel:9208352303" class="nav-phone">📞 (920) 835-2303</a><a href="quote.html" class="nav-btn">Get My Quote →</a></div><button class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></nav>
+
+<section class="page-hero">
+  <h1>Flood Insurance FAQ</h1>
+  <p>Answers to the questions we hear most often.</p>
+</section>
+
+<section class="section">
+  <div class="faq-list">
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Do I need flood insurance if I'm not in a flood zone?</span><span class="arrow">+</span></div><div class="faq-a">Yes — 40% of all flood claims come from outside high-risk flood zones. If it rains where you live, flooding is possible. Many homeowners outside flood zones can get coverage for surprisingly affordable rates through private carriers.</div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>How long before a flood policy takes effect?</span><span class="arrow">+</span></div><div class="faq-a">NFIP policies have a standard 30-day waiting period. Some private flood carriers offer shorter waiting periods or immediate coverage for new home purchases. Don't wait until a storm is forecasted — by then it's too late.</div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>What's the difference between NFIP and private flood?</span><span class="arrow">+</span></div><div class="faq-a">NFIP is the federal program with coverage up to $250,000 building / $100,000 contents. Private carriers can offer higher limits, replacement cost, additional living expenses, and sometimes lower rates. <a href="coverage.html" style="color:var(--water)">See our full comparison →</a></div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Does my homeowners cover any flood damage?</span><span class="arrow">+</span></div><div class="faq-a">No. Standard homeowners policies explicitly exclude flood damage. FEMA defines a flood as water entering from outside affecting two or more acres or properties. You need a separate flood policy.</div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>How much does flood insurance cost?</span><span class="arrow">+</span></div><div class="faq-a">Costs vary based on flood zone, elevation, foundation type, and coverage amounts. Many homeowners outside high-risk zones pay $400–$800/year. We compare multiple carriers to find your best rate.</div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>What states do you cover?</span><span class="arrow">+</span></div><div class="faq-a">We write flood insurance in Wisconsin, Michigan, and Illinois through both NFIP and private carriers. We're based in Oconto, WI with 20+ years experience.</div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Do I need an elevation certificate?</span><span class="arrow">+</span></div><div class="faq-a">It depends. Under the new NFIP Risk Rating 2.0, elevation certificates are no longer required for rating. However, having one can sometimes help lower your premium if your property sits above the base flood elevation. Some private carriers may also request one.</div></div>
+    <div class="faq rv"><div class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span>Can I get flood insurance for a rental property?</span><span class="arrow">+</span></div><div class="faq-a">Yes. Both NFIP and private carriers offer flood coverage for rental properties. As the owner, you'd insure the building structure. Your tenants would need their own contents/renters flood policy if they want their belongings covered.</div></div>
+  </div>
+  <div style="text-align:center;margin-top:40px" class="rv">
+    <p style="color:var(--muted);font-size:15px;margin-bottom:16px">Still have questions?</p>
+    <a href="contact.html" class="btn btn-outline" style="margin-right:8px">Contact Us</a>
+    <a href="quote.html" class="btn btn-primary">Get My Quote →</a>
+  </div>
+</section>
+
+<footer class="footer"><div class="footer-inner"><div class="footer-brand">Kevin Huggett Agency</div><p>📍 215 Main St, Oconto, WI 54153 · 📞 <a href="tel:9208352303">(920) 835-2303</a></p><div class="footer-links"><a href="index.html">Home</a><a href="why-flood.html">Why Flood</a><a href="coverage.html">Coverage Options</a><a href="quote.html">Get a Quote</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div><hr class="footer-line"><div class="footer-bottom">© 2026 Kevin Huggett Agency Inc. Licensed in WI, MI & IL.</div></div></footer>
+
+<script>const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:.08});document.querySelectorAll('.rv').forEach(el=>io.observe(el));</script>
+</body></html>

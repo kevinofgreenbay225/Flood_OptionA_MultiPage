@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Flood Quote | Kevin Huggett Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Playfair+Display:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="index.html" class="nav-brand"><div class="nav-icon">🌊</div><div class="nav-brand-text">Flood Insurance Quotes</div></a><div class="nav-links"><a href="index.html">Home</a><a href="why-flood.html">Why Flood</a><a href="coverage.html">Coverage Options</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div><div class="nav-right"><a href="tel:9208352303" class="nav-phone">📞 (920) 835-2303</a><a href="quote.html" class="nav-btn active">Get My Quote →</a></div><button class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></nav>
+
+<section class="page-hero">
+  <h1>Get Your Flood<br>Insurance Quote</h1>
+  <p>Fill out the details below — we'll compare NFIP and private flood rates for you.</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="flood-form rv" id="floodForm">
+      <h3>Flood Insurance Quote Request</h3>
+      <div class="form-sub">Takes about 2 minutes · No obligation</div>
+      <div class="step-indicator"><div class="step-dot active" data-step="1"></div><div class="step-dot" data-step="2"></div><div class="step-dot" data-step="3"></div></div>
+
+      <!-- STEP 1 -->
+      <div class="form-step active" data-step="1">
+        <div class="row2"><div class="fg"><label>First Name</label><input class="ff" placeholder="John" required></div><div class="fg"><label>Last Name</label><input class="ff" placeholder="Smith" required></div></div>
+        <div class="fg"><label>Email</label><input class="ff" type="email" placeholder="john@email.com" required></div>
+        <div class="fg"><label>Phone</label><input class="ff" type="tel" placeholder="(555) 234-5678" required></div>
+        <div class="fg"><label>How Did You Hear About Us? <span class="hint">(optional)</span></label><select class="ff"><option value="">Select one...</option><option>Referral from agent</option><option>Referral from friend/family</option><option>Google search</option><option>Social media</option><option>Mortgage lender</option><option>Real estate agent</option><option>Other</option></select></div>
+        <div class="form-btns"><button class="btn btn-next btn-primary" onclick="goStep(2)">Next: Property Details →</button></div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="form-step" data-step="2">
+        <div class="fg"><label>Property Address</label><input class="ff" placeholder="123 Main St, City, State ZIP"></div>
+        <div class="row2"><div class="fg"><label>Property Type</label><select class="ff"><option value="">Select...</option><option>Single family home</option><option>Condo/Townhouse</option><option>Mobile/Manufactured</option><option>Multi-family (2-4)</option><option>Commercial</option><option>Rental property</option></select></div><div class="fg"><label>Year Built</label><input class="ff" type="number" placeholder="1985"></div></div>
+        <div class="row2"><div class="fg"><label>Foundation Type</label><select class="ff"><option value="">Select...</option><option>Slab on grade</option><option>Basement (finished)</option><option>Basement (unfinished)</option><option>Crawlspace</option><option>Elevated/stilts</option><option>Not sure</option></select></div><div class="fg"><label>Number of Floors</label><select class="ff"><option value="">Select...</option><option>1 story</option><option>1.5 stories</option><option>2 stories</option><option>2+ stories</option><option>Split level</option></select></div></div>
+        <div class="row2"><div class="fg"><label>Flood Zone <span class="hint">(if known)</span></label><select class="ff"><option value="">Not sure</option><option>Zone A/AE (high risk)</option><option>Zone V/VE (coastal)</option><option>Zone X (moderate/low)</option><option>Zone B/C (low risk)</option></select></div><div class="fg"><label>Prior Flood Claims?</label><select class="ff"><option value="">Select...</option><option>No prior claims</option><option>1 claim</option><option>2+ claims</option><option>Not sure</option></select></div></div>
+        <div class="form-btns"><button class="btn btn-back" onclick="goStep(1)">← Back</button><button class="btn btn-next btn-primary" onclick="goStep(3)">Next: Coverage →</button></div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="form-step" data-step="3">
+        <div class="fg"><label>Current Flood Insurance?</label><select class="ff"><option value="">Select...</option><option>Yes — NFIP</option><option>Yes — Private</option><option>No current policy</option><option>Not sure</option></select></div>
+        <div class="row2"><div class="fg"><label>Building Coverage</label><select class="ff"><option value="">Select...</option><option>$100,000</option><option>$150,000</option><option>$200,000</option><option>$250,000 (NFIP max)</option><option>$300,000+</option><option>Recommend for me</option></select></div><div class="fg"><label>Contents Coverage</label><select class="ff"><option value="">Select...</option><option>$25,000</option><option>$50,000</option><option>$75,000</option><option>$100,000 (NFIP max)</option><option>$100,000+</option><option>Recommend for me</option></select></div></div>
+        <div class="fg"><label>Reason for Quote <span class="hint">(optional)</span></label><select class="ff"><option value="">Select...</option><option>New purchase — lender requires</option><option>Renewal — shopping rates</option><option>No policy — want protection</option><option>Refinancing</option><option>Agent/lender referral</option><option>Other</option></select></div>
+        <div class="fg"><label>Anything Else? <span class="hint">(optional)</span></label><textarea class="ff" rows="3" placeholder="Elevation cert, referring agent name, concerns..." style="resize:vertical"></textarea></div>
+        <div class="form-btns"><button class="btn btn-back" onclick="goStep(2)">← Back</button><button class="btn btn-submit" onclick="submitForm()">Submit for Quote →</button></div>
+        <div class="form-note">🔒 Secure · We respond within 1 business day</div>
+      </div>
+
+      <div class="form-success" id="formSuccess">
+        <span class="si">🌊 ✅</span>
+        <h3>We've Got Your Info!</h3>
+        <p>We'll compare NFIP and private flood rates and get back to you within 1 business day.<br>Need immediate help? Call <strong>(920) 835-2303</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="footer-inner"><div class="footer-brand">Kevin Huggett Agency</div><p>📍 215 Main St, Oconto, WI 54153 · 📞 <a href="tel:9208352303">(920) 835-2303</a></p><div class="footer-links"><a href="index.html">Home</a><a href="why-flood.html">Why Flood</a><a href="coverage.html">Coverage Options</a><a href="quote.html">Get a Quote</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div><hr class="footer-line"><div class="footer-bottom">© 2026 Kevin Huggett Agency Inc. Licensed in WI, MI & IL.</div></div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('vis');});},{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+function goStep(n){
+  document.querySelectorAll('.form-step').forEach(s=>s.classList.remove('active'));
+  document.querySelector(`.form-step[data-step="${n}"]`).classList.add('active');
+  document.querySelectorAll('.step-dot').forEach(d=>d.classList.toggle('active',parseInt(d.dataset.step)<=n));
+  window.scrollTo({top:document.getElementById('floodForm').offsetTop-80,behavior:'smooth'});
+}
+function submitForm(){
+  document.querySelectorAll('.form-step').forEach(s=>s.style.display='none');
+  document.querySelector('.step-indicator').style.display='none';
+  document.getElementById('formSuccess').classList.add('show');
+}
+</script>
+</body></html>
